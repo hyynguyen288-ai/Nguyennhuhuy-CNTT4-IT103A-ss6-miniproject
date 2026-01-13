@@ -1,0 +1,62 @@
+    <style>
+    header{
+
+    }
+        h1{
+            background-color: #CCFBF1;
+            color:#0F766E;
+        }
+        h2{
+            color:#0F766E;
+        }
+        .nav{
+            text-decoration: none;
+            color:blueviolet;
+        }
+        .nav:hover{
+            color: white;
+            background-color:#0284C7;
+        }
+        
+        body{
+            background-color: #F0F9FF;
+            font-size: 17px;
+        }
+        .introduce{
+            background-color: white;
+        }
+        .service{
+            background-color: white;
+        }
+
+        footer{
+            text-align: center;
+            background-color: #0F766E;
+            color:white;
+        }
+        thead{
+            background-color: #BAE6FD;
+            color:#0284C7;
+        }
+        .teeth{
+            background-color: #f6f9fa;
+
+        }
+        .teeth:hover{
+            background-color: #dae7ef;
+        }
+        lable{
+            color:#0F766E
+        }
+        button{
+            color:white;
+            background-color: #17b1a4;
+        }
+        button:hover{
+            background-color: #0F766E;
+        }
+        input:focus, textarea:focus{
+            outline: none;
+            border: 2px solid #121313;
+        }
+    </style>
